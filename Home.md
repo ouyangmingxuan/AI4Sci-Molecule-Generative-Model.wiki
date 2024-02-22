@@ -4,8 +4,9 @@ Welcome to the AI4Sci-Molecule-Generative-Model wiki!
 1.	[2021 NIPS] Geomol: Torsional geometric generation of molecular 3d conformer ensembles [[paper]](https://proceedings.neurips.cc/paper/2021/file/725215ed82ab6306919b485b81ff9615-Paper.pdf)[[code]](https://github.com/PattanaikL/GeoMol)
 2.	[2021 NIPS] Predicting molecular conformation via dynamic graph score matching
 3.	[2021 ICML] GraphDF: A Discrete Flow Model for Molecular Graph Generation [[paper]](https://proceedings.mlr.press/v139/luo21a.html)[[code]](https://github.com/divelab/DIG)
-4.	[2021 ICML] Learning Gradient Fields for Molecular Conformation Generation
-5.	[2021 ICLR] Learning Neural Generative Dynamics For Molecular Conformation Generation
+4.	[2021 ICML] Learning Gradient Fields for Molecular Conformation Generation [[paper]](https://proceedings.mlr.press/v139/shi21b/shi21b.pdf) [[code]](https://github.com/
+DeepGraphLearning/ConfGF)
+5.	[2021 ICLR] Learning Neural Generative Dynamics For Molecular Conformation Generation [[paper]](https://arxiv.org/pdf/2102.10240.pdf) [[code]](https://github.com/DeepGraphLearning/CGCF-ConfGen)
 6.	[2023 ICLR workshop] Improving Small Molecule Generation using Mutual Information Machine [[paper]](https://openreview.net/forum?id=iOJlwUTUyrN)
 7.	[2020 KDD] MoFlow: An Invertible Flow Model for Generating Molecular Graphs [[paper]](https://dl.acm.org/doi/pdf/10.1145/3394486.3403104)[[code]](https://github.com/calvin-zcx/moflow)
 8.	[2022 ICLR] Geodiff: A geometric diffusion model for molecular conformation generation [[paper]](https://arxiv.org/pdf/2203.02923.pdf)[[code]](https://github.com/MinkaiXu/GeoDiff)
